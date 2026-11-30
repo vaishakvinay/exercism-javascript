@@ -57,6 +57,7 @@ This repository contains my solutions to the Exercism JavaScript track.
 | 47 | High Score Board | ✅ | 30 mins |
 | 48 | Amusement Park| ✅ | 30 mins |
 | 49 | Camicia| ✅ | 8 hours |
+| 50 | Tournament| ✅ | 2 hours |
 
 ## Workflow
 
