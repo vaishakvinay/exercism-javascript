@@ -58,6 +58,11 @@ This repository contains my solutions to the Exercism JavaScript track.
 | 48 | Amusement Park| ✅ | 30 mins |
 | 49 | Camicia| ✅ | 8 hours |
 | 50 | Tournament| ✅ | 2 hours |
+| 51 | Lucky Numbers| ✅ | 1 hour |
+| 52 | Space Age| ✅ | 45 minutes |
+| 53 | Custom Signs| ✅ | 45 minutes |
+| 54 | Lasagna Master| ✅ | 1 hour 20 minutes |
+
 
 ## Workflow
 
