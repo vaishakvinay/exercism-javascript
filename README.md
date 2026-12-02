@@ -64,7 +64,8 @@ This repository contains my solutions to the Exercism JavaScript track.
 | 54 | Lasagna Master| ✅ | 1 hour 20 minutes |
 | 55 | Two Fer| ✅ | 15 minutes |
 | 56 | Elyses Destructured Enchantments| ✅ | 1 hour |
-
+| 57 | Train Driver| ✅ | 1 hour |
+| 58 | Coordinate Transformation| ✅ | 2 hour |
 
 ## Workflow
 
