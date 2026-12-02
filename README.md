@@ -66,7 +66,7 @@ This repository contains my solutions to the Exercism JavaScript track.
 | 56 | Elyses Destructured Enchantments| ✅ | 1 hour |
 | 57 | Train Driver| ✅ | 1 hour |
 | 58 | Coordinate Transformation| ✅ | 2 hour |
-
+| 59 | Bottle Song| ✅ | 1 hour |
 ## Workflow
 
 - Download exercises using Exercism CLI
