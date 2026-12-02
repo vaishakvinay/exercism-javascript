@@ -62,6 +62,8 @@ This repository contains my solutions to the Exercism JavaScript track.
 | 52 | Space Age| ✅ | 45 minutes |
 | 53 | Custom Signs| ✅ | 45 minutes |
 | 54 | Lasagna Master| ✅ | 1 hour 20 minutes |
+| 55 | Two Fer| ✅ | 15 minutes |
+| 56 | Elyses Destructured Enchantments| ✅ | 1 hour |
 
 
 ## Workflow
