@@ -67,6 +67,8 @@ This repository contains my solutions to the Exercism JavaScript track.
 | 57 | Train Driver| ✅ | 1 hour |
 | 58 | Coordinate Transformation| ✅ | 2 hour |
 | 59 | Bottle Song| ✅ | 1 hour |
+| 60 | Proverb| ✅ | 1 hour 30 minutes |
+
 ## Workflow
 
 - Download exercises using Exercism CLI
