@@ -68,6 +68,9 @@ This repository contains my solutions to the Exercism JavaScript track.
 | 58 | Coordinate Transformation| ✅ | 2 hour |
 | 59 | Bottle Song| ✅ | 1 hour |
 | 60 | Proverb| ✅ | 1 hour 30 minutes |
+| 61 | Fruit Picker| ✅ | 1 hour 30 minutes |
+| 62 | Elyses Analytic Enchantments| ✅ | 1 hour |
+| 63 | Resistor Color| ✅ | 30 minutes |
 
 ## Workflow
 
