@@ -71,6 +71,8 @@ This repository contains my solutions to the Exercism JavaScript track.
 | 61 | Fruit Picker| ✅ | 1 hour 30 minutes |
 | 62 | Elyses Analytic Enchantments| ✅ | 1 hour |
 | 63 | Resistor Color| ✅ | 30 minutes |
+| 64 | Resistor Color Duo| ✅ | 30 minutes |
+| 65 | Pangram| ✅ | 30 minutes |
 
 ## Workflow
 
