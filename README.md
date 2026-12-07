@@ -73,6 +73,9 @@ This repository contains my solutions to the Exercism JavaScript track.
 | 63 | Resistor Color| ✅ | 30 minutes |
 | 64 | Resistor Color Duo| ✅ | 30 minutes |
 | 65 | Pangram| ✅ | 30 minutes |
+| 66 | Elyses Looping Enchantments| ✅ | 1 hour |
+| 67 | ETL| ✅ | 30 minutes |
+| 68 | Captain's Log| ✅ | 1 hour |
 
 ## Workflow
 
