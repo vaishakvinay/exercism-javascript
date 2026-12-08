@@ -76,6 +76,11 @@ This repository contains my solutions to the Exercism JavaScript track.
 | 66 | Elyses Looping Enchantments| ✅ | 1 hour |
 | 67 | ETL| ✅ | 30 minutes |
 | 68 | Captain's Log| ✅ | 1 hour |
+| 69 | Knapsack| ✅ | 6 hour |
+| 70 | Lens Person| ✅ | 1 hour 30 minutes|
+| 71 | Meetup| ✅ | 3 hours |
+| 72 | Elyses Transformative Enchantments| ✅ | 1 hour |
+
 
 ## Workflow
 
