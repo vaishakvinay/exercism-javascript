@@ -80,7 +80,15 @@ This repository contains my solutions to the Exercism JavaScript track.
 | 70 | Lens Person| ✅ | 1 hour 30 minutes|
 | 71 | Meetup| ✅ | 3 hours |
 | 72 | Elyses Transformative Enchantments| ✅ | 1 hour |
-
+| 73 | RNA Transcription | ✅ | 15 minutes |
+| 74 | Reverse String| ✅ | 45 minutes |
+| 75 | Sublist| ✅ | 2 hours |
+| 76 | Scrabble Score| ✅ | 1 hour |
+| 77 | Luhn| ✅ | 1 hour |
+| 78 | Pizza Order| ✅ | 1 hour |
+| 79 | Windowing System| ✅ | 2 hours |
+| 80 | Matrix| ✅ | 2 hours |
+| 80 | Difference of Squares| ✅ | 30 minutes |
 
 ## Workflow
 
