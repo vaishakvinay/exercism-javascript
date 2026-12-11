@@ -88,7 +88,7 @@ This repository contains my solutions to the Exercism JavaScript track.
 | 78 | Pizza Order| ✅ | 1 hour |
 | 79 | Windowing System| ✅ | 2 hours |
 | 80 | Matrix| ✅ | 2 hours |
-| 80 | Difference of Squares| ✅ | 30 minutes |
+| 81 | Difference of Squares| ✅ | 30 minutes |
 
 ## Workflow
 
