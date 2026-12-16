@@ -94,8 +94,8 @@ This repository contains my solutions to the Exercism JavaScript track.
 | 84 | Bank Account| ✅ | 1 hour |
 | 85 | D&D Character| ✅ | 1 hour 30 minutes |
 | 86 | Robot Name| ✅ | 1 hour 30 minutes |
-| 87 | Book Store ✅ | 4 hour 30 minutes |
-| 88 | Grade School ✅ | 40 minutes |
+| 87 | Book Store| ✅ | 4 hour 30 minutes |
+| 88 | Grade School| ✅ | 40 minutes |
 
 
 ## Workflow
