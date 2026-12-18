@@ -99,8 +99,8 @@ This repository contains my solutions to the Exercism JavaScript track.
 | 89 | List Ops| ✅ | 2 hours |
 | 90 | Pythagorean Triplet| ✅ | 2 hours |
 | 91 | Robot Simulator| ✅ | 1 hour |
-| 92 | Clock ✅ | 3 hour 30 minutes|
-| 93 | OCR Numbers ✅ | 3 hours|
+| 92 | Clock| ✅ | 3 hour 30 minutes|
+| 93 | OCR Numbers| ✅ | 3 hours|
 
 
 ## Workflow
