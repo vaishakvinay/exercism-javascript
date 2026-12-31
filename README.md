@@ -106,6 +106,14 @@ This repository contains my solutions to the Exercism JavaScript track.
 | 96 | Factory Sensors| ✅ | 1 hour|
 | 97 | Grains| ✅ | 1 hour|
 | 98 | Simple Cipher| ✅ | 2 hours|
+| 99 | Collatz Conjecture| ✅ | 30 minutes|
+| 100 | Hamming| ✅ | 30 minutes|
+| 101 | Nucleotide Count| ✅ | 1 hour 30 minutes|
+| 102 | Series| ✅ | 2 hours|
+| 103 | Secret Handshake| ✅ | 2 hours|
+| 104 | Allergies| ✅ | 2 hours|
+| 105 | Flatten Array| ✅ | 1 hour|
+| 106 | Perfect Numbers| ✅ | 1 hour|
 
 
 
